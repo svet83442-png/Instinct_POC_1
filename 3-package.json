@@ -1,0 +1,9 @@
+{
+  "name": "instinct-poc-1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Instinct onboarding POC with OCR reference data",
+  "scripts": {
+    "verify:ocr-reference": "node verify-ocr.js"
+  }
+}

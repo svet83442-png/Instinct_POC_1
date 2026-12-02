@@ -1,0 +1,13 @@
+=== FRONT ===
+4921 8234 5678 1234
+VISA
+VALID FROM 01/24
+EXPIRES END 01/29
+JOHN SMITH
+Bank of Ireland
+
+=== BACK ===
+This card is issued by and remains the property of
+CVC 888
+1302456789222
+This card is issued by Bank of Ireland and remains its property. Subject to Bank of Ireland terms and conditions. In case of loss, please contact Bank of Ireland immediately at +353 1 234 5678 (or 1850 365 365) and visit bankofireland.com.
